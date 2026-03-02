@@ -12,9 +12,9 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
 
-        val btnMudarCor: Button = findViewById(R.id.btnMudarCor)
+        val btnMudarCor: Button = findViewById(R.id.btnMudarCor) //Acha o botão pelo id no layout
 
-        val bgColors = arrayOf(
+        val bgColors = arrayOf( // cria um array de cores
             Color.parseColor("#FABD2F"),
             Color.parseColor("#B8BB26"),
             Color.parseColor("#83A598"),
@@ -22,11 +22,11 @@ class MainActivity : ComponentActivity() {
             Color.parseColor("#8EC07C"),
         )
 
-        var i = 0
+        var i = 0 // criando a variavel fora para não criar toda vez que clicar no botão
 
-        btnMudarCor.setOnClickListener {
-            i = (i+1) % bgColors.size
-            findViewById<LinearLayout>(R.id.rootLayout).setBackgroundColor(bgColors[i])
+        btnMudarCor.setOnClickListener { //adicionando um linstener no botão que executa a ação abaixo ao detectar clique.
+            i = (i+1) % bgColors.size //cicla a variavel i pelos indices do array ( A operação de módulo não permite ir além do tamanho máximo do array.)
+            findViewById<LinearLayout>(R.id.rootLayout).setBackgroundColor(bgColors[i]) //procura o background do layout e seta a cor para o indice
         }
     }
 }
