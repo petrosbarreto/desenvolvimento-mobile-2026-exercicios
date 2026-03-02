@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">HelloMobile</string>
+    <string name="welcome_message">Bem-vindo ao Android! 👋</string>
+    <string name="student_name">Fábio Leonardo Carneiro do Amaral</string>
+    <string name="student_id">Matrícula 1241308788</string>
+    <string name="btn_change_color">Mudar cor</string>
+</resources>
