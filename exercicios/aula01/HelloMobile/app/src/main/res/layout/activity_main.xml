@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <!-- Título -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="Bem-vindo ao meu app Android!!"
+        android:textSize="24sp"
+        android:textColor="#556B2F"
+        />
+
+    <!-- Nome Completo -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="Rafael Souza Gomes Lins"
+        android:textSize="18sp"
+        />
+
+    <!-- Matrícula -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:text="Matrícula: 1232301989"
+        android:textSize="14sp"
+        />
+
+    <!-- Botão para mudar a cor do background -->
+    <Button
+        android:id="@+id/btnMudarCor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mudar a Cor do fundo"
+        android:textColor="@color/white"
+        android:background="@color/black"/>
+
+</LinearLayout>

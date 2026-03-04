@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.exemplo.hellomobile"
+    namespace = "com.exemplo.HelloMobile"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.exemplo.hellomobile"
+        applicationId = "com.exemplo.HelloMobile"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
