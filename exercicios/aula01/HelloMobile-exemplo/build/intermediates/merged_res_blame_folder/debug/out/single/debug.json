@@ -1,0 +1,98 @@
+[
+    {
+        "merged": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-merged_res-32:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-main-27:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-merged_res-32:\\mipmap-xxhdpi_ic_app_foreground.webp.flat",
+        "source": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-main-34:\\mipmap-xxhdpi\\ic_app_foreground.webp"
+    },
+    {
+        "merged": "com.viniciusandrade.hellomobile-merged_res-32:/drawable-anydpi-v26_ic_app.xml.flat",
+        "source": "com.viniciusandrade.hellomobile-main-34:/drawable-anydpi-v26/ic_app.xml"
+    },
+    {
+        "merged": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-merged_res-32:\\mipmap-xhdpi_ic_app_foreground.webp.flat",
+        "source": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-main-34:\\mipmap-xhdpi\\ic_app_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-merged_res-32:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-main-27:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-merged_res-32:\\mipmap-xhdpi_ic_app_round.webp.flat",
+        "source": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-main-34:\\mipmap-xhdpi\\ic_app_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-merged_res-32:\\mipmap-xxxhdpi_ic_app_foreground.webp.flat",
+        "source": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-main-34:\\mipmap-xxxhdpi\\ic_app_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-merged_res-32:\\mipmap-hdpi_ic_app_round.webp.flat",
+        "source": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-main-34:\\mipmap-hdpi\\ic_app_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-merged_res-32:\\mipmap-hdpi_ic_app_foreground.webp.flat",
+        "source": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-main-34:\\mipmap-hdpi\\ic_app_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-merged_res-32:\\mipmap-mdpi_ic_app_round.webp.flat",
+        "source": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-main-34:\\mipmap-mdpi\\ic_app_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-merged_res-32:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-main-27:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-merged_res-32:\\mipmap-anydpi-v26_ic_app.xml.flat",
+        "source": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-main-34:\\mipmap-anydpi-v26\\ic_app.xml"
+    },
+    {
+        "merged": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-merged_res-32:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-main-27:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-merged_res-32:\\mipmap-mdpi_ic_app_foreground.webp.flat",
+        "source": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-main-34:\\mipmap-mdpi\\ic_app_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-merged_res-32:\\mipmap-xxxhdpi_ic_app.webp.flat",
+        "source": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-main-34:\\mipmap-xxxhdpi\\ic_app.webp"
+    },
+    {
+        "merged": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-merged_res-32:\\mipmap-xxxhdpi_ic_app_round.webp.flat",
+        "source": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-main-34:\\mipmap-xxxhdpi\\ic_app_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-merged_res-32:\\drawable_ic_app.xml.flat",
+        "source": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-main-27:\\drawable\\ic_app.xml"
+    },
+    {
+        "merged": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-merged_res-32:\\mipmap-xhdpi_ic_app.webp.flat",
+        "source": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-main-34:\\mipmap-xhdpi\\ic_app.webp"
+    },
+    {
+        "merged": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-merged_res-32:\\mipmap-xxhdpi_ic_app_round.webp.flat",
+        "source": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-main-34:\\mipmap-xxhdpi\\ic_app_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-merged_res-32:\\mipmap-hdpi_ic_app.webp.flat",
+        "source": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-main-34:\\mipmap-hdpi\\ic_app.webp"
+    },
+    {
+        "merged": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-merged_res-32:\\mipmap-anydpi-v26_ic_app_round.xml.flat",
+        "source": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-main-34:\\mipmap-anydpi-v26\\ic_app_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-merged_res-32:\\mipmap-xxhdpi_ic_app.webp.flat",
+        "source": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-main-34:\\mipmap-xxhdpi\\ic_app.webp"
+    },
+    {
+        "merged": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-merged_res-32:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-main-27:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-merged_res-32:\\mipmap-mdpi_ic_app.webp.flat",
+        "source": "C:\\Users\\vinci\\.gradle\\daemon\\8.5\\com.viniciusandrade.hellomobile-main-34:\\mipmap-mdpi\\ic_app.webp"
+    }
+]

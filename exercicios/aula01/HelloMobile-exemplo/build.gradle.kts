@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.exemplo.hellomobile"
+    namespace = "com.viniciusandrade.hellomobile"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.exemplo.hellomobile"
+        applicationId = "com.viniciusandrade.hellomobile"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
@@ -20,6 +20,15 @@ android {
             isMinifyEnabled = false
         }
     }
+
+    sourceSets {
+        getByName("main") {
+            manifest.srcFile("src/main/AndroidManifest.xml")
+            java.srcDirs("app/src/main/java")
+            res.srcDirs("app/src/main/res")
+        }
+    }
+
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_1_8
         targetCompatibility = JavaVersion.VERSION_1_8

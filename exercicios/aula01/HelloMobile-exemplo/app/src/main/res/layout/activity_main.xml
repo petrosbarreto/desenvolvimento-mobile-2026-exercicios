@@ -18,21 +18,27 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Petros Barreto"
-        android:textSize="20sp"
-        android:layout_marginBottom="8dp" />
+        android:layout_marginBottom="8dp"
+        android:text="Vinicius Andrade"
+        android:textSize="20sp" />
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Matrícula: 123456"
-        android:textSize="16sp"
-        android:layout_marginBottom="32dp" />
+        android:layout_marginBottom="32dp"
+        android:text="Matrícula: 1232301920"
+        android:textSize="16sp" />
 
     <Button
         android:id="@+id/btnMudarCor"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Mudar Cor" />
+
+    <Button
+        android:id="@+id/btnReset"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Reset" />
 
 </LinearLayout>
