@@ -40,7 +40,7 @@ Crie um **app de apresentação pessoal** com as seguintes funcionalidades:
 exercicios/aula01/
 └── HelloMobile/               # Projeto Android Studio
     ├── app/
-    │   ├── src/main/
+    │   ├── src/aula02.main/
     │   │   ├── java/com/seuusername/hellomobile/
     │   │   │   └── MainActivity.kt
     │   │   └── res/

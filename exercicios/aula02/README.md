@@ -4,13 +4,13 @@
 Aplicar conceitos de Kotlin: classes, funções, controle de fluxo
 
 ## 📋 Exercício
-Criar classe `Produto` com:
+Criar classe `aula02.Produto` com:
 - Atributos: nome (String), preco (Double), estoque (Int)
 - Métodos: vender(quantidade), repor(quantidade), exibirInfo()
 - Usar data class se apropriado
 
 ### Requisitos
-- [ ] Classe Produto completa
+- [ ] Classe aula02.Produto completa
 - [ ] Método vender() reduz estoque (verificar se tem estoque)
 - [ ] Método repor() aumenta estoque
 - [ ] exibirInfo() mostra todos os dados
@@ -18,4 +18,4 @@ Criar classe `Produto` com:
 - [ ] Testar todas as operações
 
 ## 📤 Entregar
-Arquivo `Produto.kt` em `exercicios/aula02/`
+Arquivo `aula02.Produto.kt` em `exercicios/aula02/`
