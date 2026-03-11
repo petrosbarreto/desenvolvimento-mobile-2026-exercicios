@@ -10,29 +10,42 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Bem-vindo ao Android! 👋"
-        android:textSize="24sp"
-        android:textColor="#2196F3"
-        android:layout_marginBottom="16dp" />
-
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Petros Barreto"
-        android:textSize="20sp"
+        android:text="Matheus Guilherme"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
         android:layout_marginBottom="8dp" />
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Matrícula: 123456"
-        android:textSize="16sp"
+        android:text="Matrícula:"
+        android:textSize="18sp"
+        android:textColor="#666666"
+        android:textStyle="bold"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1231312049"
+        android:textSize="18sp"
+        android:textColor="#666666"
         android:layout_marginBottom="32dp" />
 
     <Button
         android:id="@+id/btnMudarCor"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Mudar Cor" />
+        android:text="Mudar Cor"
+        android:drawableLeft="@android:drawable/ic_menu_edit"
+        android:drawablePadding="8dp"/>
+
+    <Button
+        android:id="@+id/btnReset"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Resetar"
+        android:drawablePadding="8dp"/>
 
 </LinearLayout>
