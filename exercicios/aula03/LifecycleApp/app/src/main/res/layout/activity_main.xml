@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <!-- Título -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="Lifecycle Tracker"
+        android:textSize="24sp"
+        android:textColor="#556B2F" />
+
+    <!-- onCreate -->
+    <TextView
+        android:id="@+id/tvCreate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="onCreate: 0"
+        android:textSize="18sp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- onStart -->
+    <TextView
+        android:id="@+id/tvStart"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="onStart: 0"
+        android:textSize="18sp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- onResume -->
+    <TextView
+        android:id="@+id/tvResume"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="onResume: 0"
+        android:textSize="18sp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- onPause -->
+    <TextView
+        android:id="@+id/tvPause"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="onPause: 0"
+        android:textSize="18sp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- onStop -->
+    <TextView
+        android:id="@+id/tvStop"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="onStop: 0"
+        android:textSize="18sp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- onDestroy -->
+    <TextView
+        android:id="@+id/tvDestroy"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="onDestroy: 0"
+        android:textSize="18sp"
+        android:layout_marginBottom="32dp" />
+
+    <!-- Botão Reset -->
+    <Button
+        android:id="@+id/btnReset"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Reset"
+        android:textColor="@color/white"
+        android:background="@color/black" />
+
+</LinearLayout>
