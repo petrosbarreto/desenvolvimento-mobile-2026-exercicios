@@ -1,0 +1,8 @@
+<!-- res/values/strings.xml -->
+<resources>
+<string name="nome_usuario">João Silva</string>
+<string name="cargo_usuario">Desenvolvedor Android</string>
+<string name="instituicao">UNIT — Universidade Tiradentes</string>
+<string name="email_usuario">joao.silva@email.com</string>
+<string name="telefone_usuario">(79) 99999-9999</string>
+</resources>

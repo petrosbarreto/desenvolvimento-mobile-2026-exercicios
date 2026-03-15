@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#F5F5F5">
+
+    <!-- Foto de perfil (circular) -->
+    <ImageView
+        android:id="@+id/imgAvatar"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/ic_person"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="32dp"
+        app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.App.Circular" />
+
+    <!-- Nome -->
+    <TextView
+        android:id="@+id/tvNome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/nome_usuario"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        app:layout_constraintTop_toBottomOf="@id/imgAvatar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp" />
+
+    <!-- Cargo -->
+    <TextView
+        android:id="@+id/tvCargo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/cargo_usuario"
+        android:textSize="18sp"
+        android:textColor="@color/gray"
+        app:layout_constraintTop_toBottomOf="@id/tvNome"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="4dp" />
+
+    <!-- Instituição -->
+    <TextView
+        android:id="@+id/tvInstituicao"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/instituicao"
+        android:textSize="16sp"
+        android:textColor="@color/gray"
+        app:layout_constraintTop_toBottomOf="@id/tvCargo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="4dp" />
+
+    <!-- Email com ícone -->
+    <ImageView
+        android:id="@+id/iconEmail"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/ic_email"
+        app:layout_constraintTop_toBottomOf="@id/tvInstituicao"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="24dp"
+        android:layout_marginStart="32dp" />
+
+    <TextView
+        android:id="@+id/tvEmail"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/email_usuario"
+        android:textSize="16sp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="32dp"
+        app:layout_constraintTop_toTopOf="@id/iconEmail"
+        app:layout_constraintStart_toEndOf="@id/iconEmail"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Telefone com ícone -->
+    <ImageView
+        android:id="@+id/iconTelefone"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/ic_phone"
+        app:layout_constraintTop_toBottomOf="@id/iconEmail"
+        app:layout_constraintStart_toStartOf="@id/iconEmail"
+        android:layout_marginTop="16dp" />
+
+    <TextView
+        android:id="@+id/tvTelefone"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/telefone_usuario"
+        android:textSize="16sp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="32dp"
+        app:layout_constraintTop_toTopOf="@id/iconTelefone"
+        app:layout_constraintStart_toEndOf="@id/iconTelefone"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Desafios bônus (opcionais) -->
+    <!-- Capa (banner) -->
+    <ImageView
+        android:id="@+id/imgCapa"
+        android:layout_width="0dp"
+        android:layout_height="150dp"
+        android:src="@drawable/banner"
+        android:scaleType="centerCrop"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:visibility="visible"
+    />
+
+    <!-- Ícone verificado ao lado do nome -->
+    <ImageView
+        android:id="@+id/icVerificado"
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:src="@drawable/ic_verified"
+        app:layout_constraintTop_toTopOf="@id/tvNome"
+        app:layout_constraintBottom_toBottomOf="@id/tvNome"
+        app:layout_constraintStart_toEndOf="@id/tvNome"
+        android:layout_marginStart="4dp"
+        android:visibility="visible" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

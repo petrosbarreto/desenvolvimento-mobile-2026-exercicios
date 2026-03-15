@@ -1,0 +1,10 @@
+<resources>
+    <string name="nome_completo">Maria Oliveira</string>
+    <string name="cargo">Desenvolvedora Mobile</string>
+    <string name="instituicao">UNIT</string>
+    <string name="email">maria@email.com</string>
+    <string name="telefone">(79) 98888-7777</string>
+    <string name="virar">Virar</string>
+    <string name="redes_sociais">Redes Sociais</string>
+    <string name="slogan">"Transformando ideias em código"</string>
+</resources>
