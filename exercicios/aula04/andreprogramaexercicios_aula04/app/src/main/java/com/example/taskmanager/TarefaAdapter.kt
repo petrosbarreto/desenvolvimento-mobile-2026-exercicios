@@ -1,0 +1,35 @@
+package com.example.taskmanager
+
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import android.widget.CheckBox
+import android.widget.TextView
+import androidx.recyclerview.widget.RecyclerView
+
+class TarefaAdapter(private val tarefas: List<Tarefa>) :
+    RecyclerView.Adapter<TarefaAdapter.TarefaViewHolder>() {
+
+    class TarefaViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
+        val cbConcluida: CheckBox = itemView.findViewById(R.id.cbConcluida)
+        val tvTarefa: TextView = itemView.findViewById(R.id.tvTarefa)
+    }
+
+    override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): TarefaViewHolder {
+        val view = LayoutInflater.from(parent.context)
+            .inflate(R.layout.item_tarefa, parent, false)
+        return TarefaViewHolder(view)
+    }
+
+    override fun onBindViewHolder(holder: TarefaViewHolder, position: Int) {
+        val tarefa = tarefas[position]
+        holder.tvTarefa.text = tarefa.texto
+        holder.cbConcluida.isChecked = tarefa.concluida
+
+        holder.cbConcluida.setOnCheckedChangeListener { _, isChecked ->
+            tarefa.concluida = isChecked
+        }
+    }
+
+    override fun getItemCount(): Int = tarefas.size
+}
